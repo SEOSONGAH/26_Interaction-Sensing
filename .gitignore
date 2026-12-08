@@ -1,0 +1,22 @@
+# Only the CV / robot code for now (modeling, renders, PDFs come later)
+/*
+!/.gitignore
+!/README.md
+!/cv/
+
+# environments, model weights, caches
+cv/.venv/
+cv/weights/
+cv/*.pt
+cv/*.onnx
+cv/work/
+__pycache__/
+
+# runtime outputs (rewritten every second; contain camera frames)
+cv/live.jpg
+cv/live_raw.jpg
+cv/live.json
+cv/snap*.jpg
+cv/pose_*.jpg
+cv/*.log
+cv/*.zip
