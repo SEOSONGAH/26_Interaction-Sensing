@@ -3,6 +3,7 @@
 !/.gitignore
 !/README.md
 !/cv/
+!/emotion_recognition/
 
 # environments, model weights, caches
 cv/.venv/
